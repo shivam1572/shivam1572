@@ -6,7 +6,7 @@ I build practical, accessible digital solutions through AglaMove, with a focus o
 
 ![About me and my interests](./assets/about-life.svg?v=1)
 
-![My tech stack: HTML, CSS, JavaScript, Kotlin, Jetpack Compose, Firebase, Git, GitHub, Netlify](./assets/stack.svg?v=1)
+![My tech stack: HTML, CSS, JavaScript, Kotlin, Jetpack Compose, Firebase, Git, GitHub, Netlify](./assets/stack.svg?v=2)
 
 ![Developer ID — five public repositories found on 29 December 2026](./assets/id-dashboard.svg?v=1)
 
